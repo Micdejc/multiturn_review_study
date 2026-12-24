@@ -1,6 +1,6 @@
 # Multi-Turn Jailbreak Attacks on Large Language Models: A Systematic Review of Techniques, Evaluation and Defences
 
-This repository contains the supporting materials for the systematic review **"Multi-Turn Jailbreak Attacks on Large Language Models: A Systematic Review of Techniques, Evaluation and Defences"**. It includes the search queries, the study-level extraction sheet, the quality-appraisal scores and the coding scheme behind the review.
+This repository contains the supporting data for the systematic review **"Multi-Turn Jailbreak Attacks on Large Language Models: A Systematic Review of Techniques, Evaluation and Defences"**. All data behind the review are provided in a single Excel workbook (see [Repository contents](#repository-contents)).
 
 **Authors:** Michael Yamsi Tchuindjang, Nathan Duran, Phil Legg, Faiza Medjek
 **Affiliation:** University of the West of England, Bristol, UK
@@ -90,18 +90,15 @@ The review proposes the following checklist (Table 15 in the paper) to improve c
 ```
 .
 ├── README.md
-├── LICENSE
-├── search/
-│   ├── search_string.txt          # Boolean search string (Section 3.1.2)
-│   └── queries_per_source.md      # Exact query and search date for each source
-├── data/
-│   ├── records_by_source.csv      # Records identified per hosting platform (Table 2)
-│   ├── extraction_sheet.xlsx      # Study-level data extraction for the 93 core studies
-│   ├── quality_appraisal.csv      # C1–C3 scores and decisions for all 187 appraised studies
-│   └── coding_scheme.md           # Definitions of attack, evaluation and defence categories
-└── docs/
-    └── PRISMA_2020_checklist.pdf  # Completed PRISMA 2020 checklist
+└── Supplementary_Data_Multi_Turn_Jailbreak_Review.xlsx
 ```
+
+| File | Description |
+|---|---|
+| `README.md` | This overview of the review and its supporting data. |
+| `Supplementary_Data_Multi_Turn_Jailbreak_Review.xlsx` | Excel workbook containing all data underlying the review: the search strategy and records identified per source, screening and study-selection decisions, quality-appraisal scores (C1–C3) for the appraised studies, and the data extracted from the 93 core multi-turn studies. |
+
+The workbook supports the counts reported in the paper, including the PRISMA flow (Figure 1), records by hosting platform (Table 2), the appraisal score distribution (Table 5) and the evidence-mapping figures and tables in Sections 4–6.
 
 ### Quality-appraisal scheme
 
@@ -124,11 +121,11 @@ The review discusses attack mechanisms at the strategic level only. This reposit
 If you use these materials, please cite the paper:
 
 ```bibtex
-@article{tchuindjang2026multiturn,
+@article{tchuindjang2027multiturn,
   author  = {Tchuindjang, Michael Yamsi and Duran, Nathan and Legg, Phil and Medjek, Faiza},
   title   = {Multi-Turn Jailbreak Attacks on Large Language Models: A Systematic Review of Techniques, Evaluation and Defences},
   journal = {Under review},
-  year    = {2026}
+  year    = {2027}
 }
 ```
 
