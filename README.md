@@ -129,14 +129,14 @@ If you use these materials, please cite the paper:
 }
 ```
 
-## Licence
-
-Data and documentation in this repository are released under the [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) licence.
-
 ## Acknowledgements
 
 This research was funded through a PhD studentship from the University of the West of England and the Wallscourt Foundation.
 
 ## Contact
 
-Michael Yamsi Tchuindjang: michael.tchuindjang@uwe.ac.uk
+For any query about the extraction sheet, quality-appraisal scores, coding scheme and search queries, feel free to [contact me](mailto:micdejc@gmail.com).
+
+## Licence
+
+Data and documentation in this repository are released under the [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) licence.
