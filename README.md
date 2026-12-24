@@ -2,8 +2,8 @@
 
 This repository contains the supporting data for the systematic review **"Multi-Turn Jailbreak Attacks on Large Language Models: A Systematic Review of Techniques, Evaluation and Defences"**. All data behind the review are provided in a single Excel workbook (see [Repository contents](#repository-contents)).
 
-**Authors:** Michael Yamsi Tchuindjang, Nathan Duran, Phil Legg, Faiza Medjek
-**Affiliation:** University of the West of England, Bristol, UK
+<!-- **Authors:** Michael Yamsi Tchuindjang, Nathan Duran, Phil Legg, Faiza Medjek
+**Affiliation:** University of the West of England, Bristol, UK -->
 
 > **Status:** Under review. A link to the published version will be added here.
 
@@ -116,6 +116,7 @@ Decision rule: a total of 5–6 is included; 3–4 receives further assessment; 
 
 The review discusses attack mechanisms at the strategic level only. This repository contains **no operational jailbreak prompts, attack conversations or harmful model outputs**. It holds bibliographic and methodological data about published studies only.
 
+<!-- 
 ## Citation
 
 If you use these materials, please cite the paper:
@@ -136,7 +137,7 @@ This research was funded through a PhD studentship from the University of the We
 ## Contact
 
 For any query about the extraction sheet, quality-appraisal scores, coding scheme and search queries, feel free to [contact me](mailto:micdejc@gmail.com).
-
+-->
 ## Licence
 
 Data and documentation in this repository are released under the [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) licence.
